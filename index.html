@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#4CAF50">
+<!-- optional icons for browser fallback -->
+<link rel="icon" href="/icons/icon-192.png">
+
+</head>
+<body>
+    <div class="container">
+        <h1>To Do List</h1>
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Add a new task..." autofocus>
+            <button id="addBtn">Add</button>
+        </div>
+        <ul id="taskList"></ul>
+        <div class="stats">
+            <span id="taskCount">0 tasks</span>
+            <button id="clearCompleted">Clear Completed</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
